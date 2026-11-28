@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 186" width="1120" height="186" role="img" aria-labelledby="title desc">
+<title id="title">Defensive alert triage workflow</title><desc id="desc">Review events, validate context, and document the decision to close, investigate, or escalate.</desc>
+<rect width="1120" height="186" rx="18" fill="#132338"/>
+<g fill="#1A3048" stroke="#3B5770"><rect x="24" y="22" width="324" height="142" rx="12"/><rect x="398" y="22" width="324" height="142" rx="12"/><rect x="772" y="22" width="324" height="142" rx="12"/></g>
+<g fill="none" stroke="#6AE3D5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M362 93h22m-8-7 8 7-8 7"/><path d="M736 93h22m-8-7 8 7-8 7"/></g>
+<g font-family="DejaVu Sans, sans-serif">
+<g fill="#6AE3D5" font-size="15" font-weight="bold"><text x="48" y="55">01</text><text x="422" y="55">02</text><text x="796" y="55">03</text></g>
+<g fill="#F1F6FC" font-size="23" font-weight="bold"><text x="48" y="91">Review events</text><text x="422" y="91">Validate context</text><text x="796" y="91">Record the decision</text></g>
+<g fill="#BED0E3" font-size="16"><text x="48" y="123">Order by time, account and host.</text><text x="422" y="123">Separate facts from assumptions.</text><text x="796" y="123">Close, investigate or escalate.</text></g>
+</g></svg>
