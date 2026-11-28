@@ -1,27 +1,22 @@
-# Cybersecurity Portfolio | THERY14
+# Santiago Rodríguez | Blue Team Portfolio
 
-<p align="center">
-  <strong>Blue Team · SOC Operations · Python Security Automation · Linux Hardening</strong>
-</p>
+![Blue Team portfolio banner with a stylized timeline of sign-in events](docs/portfolio/blue-team-banner.svg)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Blue%20Team-0ea5e9?style=for-the-badge" alt="Blue Team focus">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-111827?style=for-the-badge" alt="Linux and Windows">
-  <img src="https://img.shields.io/badge/Safety-Defensive%20Only-16a34a?style=for-the-badge" alt="Defensive only">
-</p>
+IT support specialist and Systems Engineering student in Colombia, building toward a first **SOC L1 / Junior Cybersecurity Analyst** role. I bring experience prioritizing support tickets, documenting investigations, and escalating incidents with Jira and Remedy. The labs below show how I apply that workflow to defensive security using synthetic data.
 
-**I am building practical cybersecurity skills through defensive tools, repeatable labs, and documented investigations.** This repository is a hands-on portfolio focused on entry-level SOC and Junior Cybersecurity Analyst workflows.
+**Start here:** Open the [Windows Authentication Investigation](https://github.com/THERY14/windows-auth-investigation), compare your timeline with the walkthrough, then try the [SOC Alert Triage Lab](https://github.com/THERY14/soc-alert-triage-lab) to practice documenting and escalating alerts.
 
-> **Portfolio principle:** every project should be reproducible, documented, testable, and honest about its limitations. All exercises are designed for synthetic data or systems I own / am authorized to assess.
+![Defensive triage workflow: review events, validate context, then document and escalate as warranted](docs/portfolio/triage-workflow.svg)
 
 ## Featured projects
 
-| Project | What it does | Skills demonstrated |
+| Project | What you can review | Skills demonstrated |
 |---|---|---|
-| [SOC Log Analyzer](projects/soc-log-analyzer/) | Parses authentication events and flags repeated failures and successful logins after failure bursts. | Python, log analysis, detection logic, alert triage, JSON, unit tests |
-| [Linux Posture Audit](projects/linux-posture-audit/) | Performs read-only baseline checks for selected Linux security settings and produces structured findings. | Linux, SSH hardening, permissions, firewall awareness, risk prioritization |
-| [CyberLabKit](#cyberlabkit) | Creates local cybersecurity lab workspaces and generates Markdown evidence reports. | Python CLI, lab documentation, repeatable learning environments |
+| [Windows Authentication Investigation](https://github.com/THERY14/windows-auth-investigation) | A synthetic Windows sign-in timeline, CSV evidence and a walkthrough. | Event IDs 4624 and 4625, timeline reconstruction, evidence notes |
+| [SOC Alert Triage Lab](https://github.com/THERY14/soc-alert-triage-lab) | A synthetic alert queue, a decision template and a reference resolution. | Alert prioritization, validation, escalation |
+| [SOC Log Analyzer](projects/soc-log-analyzer/) | A Python tool that flags repeated sign-in failures and successful sign-ins after failure bursts. | Python, log parsing, JSON output, unit tests |
+| [Linux Posture Audit](projects/linux-posture-audit/) | A read-only baseline checker that documents findings and when a check cannot be verified. | Linux, SSH configuration, permissions, risk prioritization |
+| [CyberLabKit](#cyberlabkit) | A local CLI for creating lab workspaces and generating Markdown evidence reports. | Python CLI, reproducible lab documentation |
 
 ## Project 1 — SOC Log Analyzer
 
