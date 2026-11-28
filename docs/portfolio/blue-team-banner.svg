@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 290" width="1120" height="290" role="img" aria-labelledby="title desc">
+<title id="title">Santiago Rodríguez, Blue Team Portfolio</title><desc id="desc">Dark navy banner with a stylized Windows sign-in event timeline.</desc>
+<rect width="1120" height="290" rx="22" fill="#101C2D"/>
+<path d="M740 0h380v290H600z" fill="#15283D"/>
+<rect x="48" y="48" width="46" height="4" rx="2" fill="#59E2D2"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="48" y="85" fill="#86E6DC" font-size="16" letter-spacing="2">DEFENSIVE CYBERSECURITY</text>
+<text x="46" y="148" fill="#F4F8FE" font-size="53" font-weight="bold">Santiago Rodríguez</text>
+<text x="48" y="194" fill="#B6CBE2" font-size="25">Blue Team Portfolio</text>
+<text x="48" y="239" fill="#B6CBE2" font-size="17">SOC triage  /  Windows logs  /  Linux security</text>
+<g transform="translate(712 52)">
+<rect width="357" height="185" rx="16" fill="#101C2D" stroke="#38546B"/>
+<text x="25" y="37" fill="#B6CBE2" font-size="15" letter-spacing="1">SYNTHETIC SIGN-IN EVENTS</text>
+<path d="M50 92H307" stroke="#557D96" stroke-width="2"/>
+<g fill="#F4B86B"><circle cx="54" cy="92" r="7"/><circle cx="137" cy="92" r="7"/><circle cx="220" cy="92" r="7"/></g>
+<circle cx="303" cy="92" r="7" fill="#59E2D2"/>
+<g fill="#EBF3FF" font-family="monospace" font-size="16" text-anchor="middle"><text x="54" y="125">4625</text><text x="137" y="125">4625</text><text x="220" y="125">4625</text><text x="303" y="125">4624</text></g>
+<text x="25" y="160" fill="#B6CBE2" font-size="14">Failed attempts followed by a success</text>
+</g></g></svg>
