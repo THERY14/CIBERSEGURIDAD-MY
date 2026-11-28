@@ -2,7 +2,7 @@
 
 ![Blue Team portfolio banner with a stylized timeline of sign-in events](docs/portfolio/blue-team-banner.svg)
 
-IT support specialist and Systems Engineering student in Colombia, building toward a first **SOC L1 / Junior Cybersecurity Analyst** role. I bring experience prioritizing support tickets, documenting investigations, and escalating incidents with Jira and Remedy. The labs below show how I apply that workflow to defensive security using synthetic data.
+IT support specialist and Systems Engineering student in Colombia, building toward a first **SOC L1 / Junior Cybersecurity Analyst** role. I bring experience prioritizing support tickets, documenting support cases, and escalating incidents with Jira and Remedy. The labs below show how I apply that workflow to defensive security using synthetic data.
 
 **Start here:** Open the [Windows Authentication Investigation](https://github.com/THERY14/windows-auth-investigation), compare your timeline with the walkthrough, then try the [SOC Alert Triage Lab](https://github.com/THERY14/soc-alert-triage-lab) to practice documenting and escalating alerts.
 
