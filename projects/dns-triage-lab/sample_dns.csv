@@ -1,0 +1,10 @@
+timestamp,client,query,rcode
+2026-01-15T09:00:00Z,lab-ws01,portal.example,NOERROR
+2026-01-15T09:00:30Z,lab-ws02,updates.example,NOERROR
+2026-01-15T09:01:00Z,lab-ws01,one.invalid,NXDOMAIN
+2026-01-15T09:02:00Z,lab-ws01,two.invalid,NXDOMAIN
+2026-01-15T09:03:00Z,lab-ws01,three.invalid,NXDOMAIN
+2026-01-15T09:04:00Z,lab-ws01,four.invalid,NXDOMAIN
+2026-01-15T09:05:00Z,lab-ws01,five.invalid,NXDOMAIN
+2026-01-15T09:06:00Z,lab-ws03,abcdefghijklmnopqrstuvwxyz0123456789abcd.example,NOERROR
+2026-01-15T09:15:00Z,lab-ws02,typo.invalid,NXDOMAIN
