@@ -14,6 +14,7 @@ IT support specialist and Systems Engineering student in Colombia, building towa
 |---|---|---|
 | [Windows Authentication Investigation](https://github.com/THERY14/windows-auth-investigation) | A synthetic Windows sign-in timeline, CSV evidence and a walkthrough. | Event IDs 4624 and 4625, timeline reconstruction, evidence notes |
 | [SOC Alert Triage Lab](https://github.com/THERY14/soc-alert-triage-lab) | A synthetic alert queue, a decision template and a reference resolution. | Alert prioritization, validation, escalation |
+| [DNS Triage Lab](projects/dns-triage-lab/) | Python CLI to review synthetic DNS events and flag NXDOMAIN bursts and long labels. | DNS, network security, alert validation, JSON reports |
 | [SOC Log Analyzer](projects/soc-log-analyzer/) | A Python tool that flags repeated sign-in failures and successful sign-ins after failure bursts. | Python, log parsing, JSON output, unit tests |
 | [Linux Posture Audit](projects/linux-posture-audit/) | A read-only baseline checker that documents findings and when a check cannot be verified. | Linux, SSH configuration, permissions, risk prioritization |
 | [CyberLabKit](#cyberlabkit) | A local CLI for creating lab workspaces and generating Markdown evidence reports. | Python CLI, reproducible lab documentation |
@@ -88,6 +89,7 @@ cyberlabkit report my-first-lab
 
 - Cisco Networking Academy — Introduction to Cybersecurity
 - Cisco Networking Academy — Python Essentials 1
+- Cisco Networking Academy — Networking Basics (completed December 2026)
 - Santander Academy — Introduction to Data Science
 
 ## Engineering quality
